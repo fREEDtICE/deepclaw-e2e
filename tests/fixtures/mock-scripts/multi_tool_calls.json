@@ -1,0 +1,36 @@
+{
+  "steps": [
+    {
+      "call_id": "call_1",
+      "response": {
+        "tool_calls": [
+          {
+            "name": "read_file",
+            "arguments": {
+              "path": "file1.txt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "call_id": "call_2",
+      "response": {
+        "tool_calls": [
+          {
+            "name": "read_file",
+            "arguments": {
+              "path": "file2.txt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "call_id": "call_3",
+      "response": {
+        "final_text": "Multi-tool call test completed"
+      }
+    }
+  ]
+}

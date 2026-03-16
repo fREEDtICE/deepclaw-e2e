@@ -1,0 +1,13 @@
+{
+  "steps": [
+    {
+      "call_id": "call_1",
+      "response": {
+        "error": {
+          "code": "provider_timeout",
+          "message": "Provider request timed out"
+        }
+      }
+    }
+  ]
+}

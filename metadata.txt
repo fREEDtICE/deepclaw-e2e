@@ -1,0 +1,17 @@
+package_time_utc=2026-03-15T01:57:46Z
+package_time_epoch=1773539866
+repo_root=/Users/dafengxu/Dev/rs-deepagents
+cli_dir=/Users/dafengxu/Dev/rs-deepagents/crates/deepagents-cli
+binary_source=/Users/dafengxu/Dev/rs-deepagents/target/debug/deepagents
+binary_output=/Users/dafengxu/Downloads/deepclaw/deepagents-cli
+build_profile=debug
+head_commit=2e21dde42fe11a8552824bbe8a2c79d32e585ae4
+head_short=2e21dde
+head_branch=codex/feat/llmprovider
+git_dirty=true
+rustc_version=rustc 1.94.0 (4a4ef493e 2026-03-02)
+cargo_version=cargo 1.94.0 (85eff7c80 2026-01-15)
+host_os=Darwin
+host_arch=arm64
+doc_source=/Users/dafengxu/Dev/rs-deepagents/docs/design/cli-e2e-test-plan.md
+doc_output=/Users/dafengxu/Downloads/deepclaw/cli-e2e-test-plan.md

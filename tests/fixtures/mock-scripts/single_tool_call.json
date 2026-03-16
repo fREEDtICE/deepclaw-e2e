@@ -1,0 +1,10 @@
+{
+  "steps": [
+    {
+      "call_id": "call_1",
+      "response": {
+        "final_text": "Single tool call test completed successfully"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[package]
+name = "deepagents-cli-e2e-tests"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# 测试配置
+[dev-dependencies]
+serde_json = "1.0"
+
+[[test]]
+name = "e2e_module1_tool"
+path = "e2e_module1_tool.rs"
+
+[[test]]
+name = "e2e_module2_run_provider"
+path = "e2e_module2_run_provider.rs"
+
+[[test]]
+name = "e2e_module2_run_errors"
+path = "e2e_module2_run_errors.rs"
+
+[[test]]
+name = "e2e_module3_skills"
+path = "e2e_module3_skills.rs"
+
+[[test]]
+name = "e2e_module4_config"
+path = "e2e_module4_config.rs"
+
+[[test]]
+name = "e2e_module5_memory_lifecycle"
+path = "e2e_module5_memory_lifecycle.rs"
+
+[[test]]
+name = "e2e_module5_memory_query"
+path = "e2e_module5_memory_query.rs"
+
+[[test]]
+name = "e2e_module6_observability"
+path = "e2e_module6_observability.rs"
+
+[[test]]
+name = "e2e_module7_supplemental"
+path = "e2e_module7_supplemental.rs"

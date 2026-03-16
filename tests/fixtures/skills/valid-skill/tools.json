@@ -1,0 +1,36 @@
+{
+  "tools": [
+    {
+      "name": "tool1",
+      "description": "First test tool for E2E testing",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "File path parameter"
+          },
+          "content": {
+            "type": "string",
+            "description": "Content parameter"
+          }
+        },
+        "required": ["path"]
+      }
+    },
+    {
+      "name": "tool2",
+      "description": "Second test tool for E2E testing",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Query parameter"
+          }
+        },
+        "required": ["query"]
+      }
+    }
+  ]
+}
